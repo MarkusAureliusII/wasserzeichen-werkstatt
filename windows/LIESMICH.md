@@ -71,6 +71,10 @@ beschriftung.json    die Aufschriften im Fensterkopf
 Beide stehen bewusst nicht im Repository — sie enthalten Kundendaten. Einmal in
 die VM kopieren genügt, sie bleiben dort liegen.
 
+Das Setup aus den GitHub-Releases enthält sie deshalb nicht. Bei einer
+Neuinstallation beide Dateien von Hand nach `%USERPROFILE%\Wasserzeichen\` legen.
+Ein Update oder eine Installation über eine vorhandene lässt sie unberührt.
+
 **5. Inno Setup 6 installieren** (optional, nur für die Setup-Datei)
 
 ```
@@ -107,7 +111,7 @@ app\                 der eigentliche Programmcode ~50 KB ändert sich ständig
 Ein Update tauscht nur `app\` aus. Deshalb liegt der Code dort als lose
 `.py`-Dateien und nicht in der exe.
 
-Nutzdaten liegen getrennt davon in `Dokumente\Wasserzeichen\` und überleben
+Nutzdaten liegen getrennt davon in `%USERPROFILE%\Wasserzeichen\` und überleben
 jede Neuinstallation.
 
 ## Neue Bibliothek nötig?
