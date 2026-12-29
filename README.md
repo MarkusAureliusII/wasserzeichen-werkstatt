@@ -51,9 +51,8 @@ Repository nicht enthalten.
 
 Der Quelltext steht unter der [MIT-Lizenz](LICENSE).
 
-Davon ausgenommen sind Logos, Namen und Marken, insbesondere die Dateien unter
-`windows/daten/`. Sie gehören ihren jeweiligen Inhabern und dürfen nicht
-weiterverwendet werden.
+Davon ausgenommen sind Logos, Namen und Marken. Sie gehören ihren jeweiligen
+Inhabern und dürfen nicht weiterverwendet werden.
 
 Die fertige Windows-Fassung liefert ffmpeg als eigenständiges Programm mit. Dafür
 gilt die GPL, siehe `FFMPEG-LIZENZ.txt` im Installationsordner.
