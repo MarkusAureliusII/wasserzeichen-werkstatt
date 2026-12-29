@@ -46,3 +46,14 @@ einem Windows-x64-Rechner, sobald ein Tag `v*` gepusht wird — Einzelheiten in
 
 Das Logo wird als `wasserzeichen.png` neben den Skripten erwartet und ist in diesem
 Repository nicht enthalten.
+
+## Lizenz
+
+Der Quelltext steht unter der [MIT-Lizenz](LICENSE).
+
+Davon ausgenommen sind Logos, Namen und Marken, insbesondere die Dateien unter
+`windows/daten/`. Sie gehören ihren jeweiligen Inhabern und dürfen nicht
+weiterverwendet werden.
+
+Die fertige Windows-Fassung liefert ffmpeg als eigenständiges Programm mit. Dafür
+gilt die GPL, siehe `FFMPEG-LIZENZ.txt` im Installationsordner.
